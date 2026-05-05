@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Senin İçin 💖</title>
+
+  <style>
+    body {
+      background: linear-gradient(to bottom, #ffd6e7, #fff);
+      font-family: Arial;
+      text-align: center;
+      color: #444;
+    }
+
+    .kart {
+      background-color: white;
+      width: 320px;
+      margin: 80px auto;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #ff6f9c;
+    }
+
+    select {
+      width: 90%;
+      padding: 8px;
+      margin: 10px 0;
+      border-radius: 10px;
+    }
+
+    button {
+      background-color: #ff8fb1;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    #son {
+      display: none;
+    }
+
+    img {
+      width: 250px;
+      border-radius: 15px;
+      margin-top: 20px;
+    }
+
+    .mesaj {
+      margin-top: 15px;
+      font-size: 18px;
+      color: #ff4d88;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="kart" id="anket">
+  <h2>Senin İçin Küçük Bir Test 💌</h2>
+
+  <p>Benimle ilk tanıştığında ne hissettin?</p>
+  <select>
+    <option>Seç</option>
+    <option>Hemen etkilendim 😍</option>
+    <option>Merak ettim 🤔</option>
+    <option>Zamanla sevdim 💗</option>
+  </select>
+
+  <p>En çok neyimi seviyorsun?</p>
+  <select>
+    <option>Seç</option>
+    <option>Gülüşünü 😊</option>
+    <option>Karakterini 💖</option>
+    <option>Her şeyini 🫶</option>
+  </select>
+
+  <p>Beni ne kadar seviyorsun?</p>
+  <select>
+    <option>Seç</option>
+    <option>Çok ❤️</option>
+    <option>Çooook ❤️‍🔥</option>
+    <option>Sonsuz ♾️</option>
+  </select>
+
+  <br><br>
+  <button onclick="gonder()">Gönder 💌</button>
+</div>
+
+<div class="kart" id="son">
+  <h2>Sürpriz 💖</h2>
+
+  <img src="<a href="https://ibb.co/B06ysP2"><img src="https://i.ibb.co/Xc57J4x/Mu-MFao3.jpg" alt="Mu-MFao3" border="0"></a>" alt="foto">
+
+  <p class="mesaj">
+    İYİKİ HAYATIMA GİRDİN HEWAL SEVGİLİM 🩷
+  </p>
+</div>
+
+<script>
+function gonder() {
+  document.getElementById("anket").style.display = "none";
+  document.getElementById("son").style.display = "block";
+}
+</script>
+
+</body>
+</html>
